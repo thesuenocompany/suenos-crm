@@ -118,7 +118,7 @@ function Sidebar({ mobile, onClose }) {
 }
 
 // ─── HEADER ───────────────────────────────────────────────────────────────────
-const VL = { dashboard:'Dashboard', accounts:'Accounts', visits:'Visits', tasks:'Tasks', orders:'Orders', 'menu-placements':'Menu Placements', tastings:'Tastings', calendar:'Events Calendar', products:'Products', stores:'Fulfillment Stores', 'sales-import':'Sales Import', targets:'Targets', users:'Team & Settings', reports:'Reports', map:'Account Map', 'trade-leads':'Trade Leads', 'account-detail':'Account', 'new-account':'New Account', 'new-visit':'Log Visit', 'new-order':'New Order', 'new-tasting':'New Tasting', 'sampling-request':'Sampling Request',
+const VL = { 'public-directory-health':'Directory Health', dashboard:'Dashboard', accounts:'Accounts', visits:'Visits', tasks:'Tasks', orders:'Orders', 'menu-placements':'Menu Placements', tastings:'Tastings', calendar:'Events Calendar', products:'Products', stores:'Fulfillment Stores', 'sales-import':'Sales Import', targets:'Targets', users:'Team & Settings', reports:'Reports', map:'Account Map', 'trade-leads':'Trade Leads', 'account-detail':'Account', 'new-account':'New Account', 'new-visit':'Log Visit', 'new-order':'New Order', 'new-tasting':'New Tasting', 'sampling-request':'Sampling Request',
   'order-promo':'Order Promotional Materials', 'my-promo-orders':'My Promotional Material Orders',
   'manage-promo':'Manage Promotional Materials', 'promo-orders-admin':'Promotional Material Orders',
   'manage-promo-categories':'Manage Promotional Material Categories',
